@@ -26,7 +26,6 @@
 - 💼 Business Management
 - 🧩 Problem Solving
 - 🤝 Teamwork & Communication
-
 - <p>
 <img src="https://skillicons.dev/icons?i=python,git,github,mysql,vscode" />
 </p>
