@@ -24,7 +24,7 @@ MBA Student | Business & Management Enthusiast | Python Learner | Data & Technol
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🛠️ Skills & Technologies:
 
 ### 💻 Programming & Development
 
