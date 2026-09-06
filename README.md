@@ -50,7 +50,7 @@ MBA Student | Business & Management Enthusiast | Python Learner | Data & Technol
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
-### 💼 Professional Skills
+### 💼 Professional Skills:
 
 * 📈 Business Strategy
 * 💰 Finance & Financial Analysis
